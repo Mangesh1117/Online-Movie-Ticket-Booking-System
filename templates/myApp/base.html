@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book My Movie</title>
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+
+    <!-- Individual Page CSS -->
+    {% block extra_css %}
+    {% endblock %}
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="logo-container">
+            <img src="{% static 'images/bom.jpg' %}" alt="Book My Movie">
+        </div>
+
+        <div class="navigation-container">
+
+            <!-- Left Navigation -->
+            <nav class="main-nav">
+                <a href="/myApp/">Home</a>
+                <a href="/myApp/movies/">Movies</a>
+                <a href="/myApp/comming/">Streams</a>
+                <a href="/myApp/comming/">Events</a>
+                <a href="/myApp/comming/">Plays</a>
+                <a href="/myApp/comming/">Sports</a>
+                <a href="/myApp/comming/">Activity</a>
+            </nav>
+
+            <!-- Right Navigation -->
+            <nav class="user-nav">
+
+                {% if user.is_authenticated %}
+
+                <form method="post" action="#">
+                    {% csrf_token %}
+                    <input type="submit" value="Logout">
+                </form>
+
+                {% else %}
+
+                <a href="/myApp/signin/">Signin</a>
+                <a href="/accounts/login/">Login</a>
+
+                {% endif %}
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Child Page Content -->
+    <main class="site-main">
+
+        {% block child %}
+        {% endblock %}
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <p>
+                <b>List your show</b>
+                Got a show, event, activity or a great experience?
+                Partner with us and get listed on BookMyMovie.com
+            </p>
+
+            <button type="button">Contact Today!</button>
+
+        </div>
+
+        <nav class="footer-nav">
+            <a href="/myApp/comming/">24/7 Customer Care</a>
+            <a href="/myApp/comming/">Resend Booking Confirmation</a>
+            <a href="/myApp/comming/">Subscribe to Newsletter</a>
+        </nav>
+
+        <p class="copyright">
+            © BookMyMovie. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

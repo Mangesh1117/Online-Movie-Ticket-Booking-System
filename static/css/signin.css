@@ -1,0 +1,155 @@
+
+/* SIGNUP PAGE CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Main Container */
+
+.signup-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+/* Signup Card */
+
+.signup-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    border-top: 5px solid #e63946;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Signup Header */
+
+.signup-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.signup-header h2 {
+    color: #e63946;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.signup-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Signup Form */
+
+.signup-form form p {
+    margin-bottom: 18px;
+}
+
+.signup-form form label {
+    display: block;
+    color: #333;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+.signup-form form input:not([type="submit"]),
+.signup-form form select,
+.signup-form form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+
+.signup-form form input:focus,
+.signup-form form select:focus,
+.signup-form form textarea:focus {
+    border-color: #e63946;
+    box-shadow: 0 0 5px rgba(230, 57, 70, 0.2);
+}
+
+/* Signup Button */
+
+.signup-form .signup-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-form .signup-btn:hover {
+    background-color: #c82333;
+}
+
+/* Help Text */
+
+.signup-form .helptext {
+    display: block;
+    color: #777;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* Error Messages */
+
+.signup-form .errorlist {
+    color: #e63946;
+    font-size: 13px;
+    margin: 5px 0 10px 18px;
+}
+
+/* Signup Footer */
+
+.signup-footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.signup-footer p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+
+    .signup-card {
+        padding: 25px 20px;
+    }
+
+    .signup-header h2 {
+        font-size: 24px;
+    }
+
+}

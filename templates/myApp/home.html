@@ -1,0 +1,54 @@
+
+{% extends 'myApp/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+{% block child %}
+
+<div class="home-page">
+
+    <div class="home-heading">
+        <h2>Explore Movies</h2>
+        <p>Book your favourite movie tickets online!</p>
+    </div>
+
+    <div class="home-movie-list">
+
+        {% for i in mlist %}
+
+        <div class="home-movie-card">
+
+            <div class="home-movie-icon">
+                &#127916;
+            </div>
+
+            <h3>{{ i.title }}</h3>
+
+            <a href="booking/{{i.id}}" class="home-book-btn">
+                Book Tickets
+            </a>
+
+        </div>
+
+        {% empty %}
+
+        <p class="home-empty">No movies available currently.</p>
+
+        {% endfor %}
+
+    </div>
+
+    {% if user.is_superuser %}
+    <div class="home-admin">
+        <button type="button" class="home-add-btn">
+            Add Movie
+        </button>
+    </div>
+    {% endif %}
+
+</div>
+
+{% endblock %}

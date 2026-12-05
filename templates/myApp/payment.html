@@ -1,0 +1,72 @@
+
+{% extends 'myApp/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/payment.css' %}">
+{% endblock %}
+
+{% block child %}
+
+<div class="payment-page">
+
+    <div class="payment-card">
+
+        <div class="payment-success-icon">
+            &#10003;
+        </div>
+
+        <h2>Booking Confirmation</h2>
+
+        <p class="payment-message">
+            Thank you for booking with us!
+        </p>
+
+        <div class="payment-summary">
+
+            <h3>Payment Summary</h3>
+
+            <div class="payment-row">
+                <span>Total Tickets</span>
+                <strong>{{ number }}</strong>
+            </div>
+
+            <div class="payment-row">
+                <span>Total Amount</span>
+                <strong class="payment-amount">₹{{ price }}</strong>
+            </div>
+
+        </div>
+
+        <div class="payment-method">
+
+            <h3>Choose Your Payment Method</h3>
+
+            <p>Scan the QR code below to make your payment.</p>
+
+            <div class="payment-qr">
+                <img src="{% static 'images/qr.jpg' %}"
+                     alt="Payment QR Code">
+            </div>
+
+            <p class="payment-or">OR</p>
+
+            <div class="payment-cash">
+
+                <h3>Cash Payment</h3>
+
+                <p>You can also pay by cash at the counter.</p>
+
+            </div>
+
+        </div>
+
+        <h3 class="payment-thankyou">
+            Thank You! Enjoy Your Movie!
+        </h3>
+
+    </div>
+
+</div>
+
+{% endblock %}

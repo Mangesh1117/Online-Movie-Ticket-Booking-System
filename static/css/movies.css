@@ -1,0 +1,118 @@
+
+/* =========================
+   MOVIES PAGE CSS
+   RED + WHITE THEME
+========================= */
+
+.movies-page {
+    width: 90%;
+    max-width: 1100px;
+    min-height: 400px;
+    margin: 40px auto;
+}
+
+/* Heading */
+
+.movies-page .movies-heading {
+    margin-bottom: 30px;
+}
+
+.movies-page .movies-heading h2 {
+    color: #e63946;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.movies-page .movies-heading p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* Table Container */
+
+.movies-page .movies-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Table */
+
+.movies-page .movies-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Table Header */
+
+.movies-page .movies-table thead {
+    background-color: #e63946;
+    color: white;
+}
+
+.movies-page .movies-table th {
+    padding: 17px 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Table Body */
+
+.movies-page .movies-table td {
+    padding: 16px 20px;
+    color: #333;
+    font-size: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Alternate Rows */
+
+.movies-page .movies-table tbody tr:nth-child(even) {
+    background-color: #fff5f5;
+}
+
+/* Hover Effect */
+
+.movies-page .movies-table tbody tr:hover {
+    background-color: #ffe6e6;
+    transition: 0.3s;
+}
+
+/* Last Row */
+
+.movies-page .movies-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Empty Message */
+
+.movies-page .movies-table .no-movies {
+    text-align: center;
+    color: #777;
+    padding: 30px;
+    font-size: 16px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .movies-page {
+        width: 95%;
+        margin: 25px auto;
+    }
+
+    .movies-page .movies-heading h2 {
+        font-size: 24px;
+    }
+
+    .movies-page .movies-table th,
+    .movies-page .movies-table td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+}

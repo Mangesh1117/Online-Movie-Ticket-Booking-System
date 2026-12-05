@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Signup</title>
+    <link rel="stylesheet" href="{% static 'css/signin.css' %}">
+</head>
+<body>
+
+    <div class="signup-container">
+        <div class="signup-card">
+
+            <div class="signup-header">
+                <h2>Please Signup</h2>
+                <p>Create your account and get started!</p>
+            </div>
+
+            <div class="signup-form">
+                <form method="post">
+                    {% csrf_token %}
+                    {{form.as_p}}
+
+                    <input type="submit" name="signup" value="Sign Up" class="signup-btn">
+                </form>
+            </div>
+
+            <div class="signup-footer">
+                <p>Welcome aboard! Enjoy your journey.</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

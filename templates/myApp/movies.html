@@ -1,0 +1,58 @@
+
+{% extends "myApp/base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/movies.css' %}">
+{% endblock %}
+
+{% block child %}
+
+<div class="movies-page">
+
+    <div class="movies-heading">
+        <h2>Available Movies</h2>
+        <p>Explore our available movies and ticket prices.</p>
+    </div>
+
+    <div class="movies-table-container">
+
+        <table class="movies-table">
+
+            <thead>
+                <tr>
+                    <th>Movie Name</th>
+                    <th>Price</th>
+                    <th>Tickets Remaining</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for i in list %}
+
+                <tr>
+                    <td>{{ i.title }}</td>
+                    <td>₹{{ i.fare }}</td>
+                    <td>{{ i.remaning_seat }}</td>
+                </tr>
+
+                {% empty %}
+
+                <tr>
+                    <td colspan="3" class="no-movies">
+                        No movies available currently.
+                    </td>
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+{% endblock %}

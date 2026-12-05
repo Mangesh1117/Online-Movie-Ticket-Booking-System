@@ -1,0 +1,104 @@
+
+/* HOME PAGE ONLY */
+
+.home-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    min-height: 350px;
+}
+
+/* Heading */
+
+.home-page .home-heading h2 {
+    color: #e63946;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.home-page .home-heading p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Movie Grid */
+
+.home-page .home-movie-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* Movie Card */
+
+.home-page .home-movie-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.home-page .home-movie-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.home-page .home-movie-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home-page .home-movie-card h3 {
+    color: #333;
+    margin-bottom: 22px;
+    font-size: 21px;
+}
+
+/* Book Button */
+
+.home-page .home-book-btn {
+    display: inline-block;
+    background: #e63946;
+    color: white;
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.home-page .home-book-btn:hover {
+    background: #c82333;
+}
+
+/* Admin Button */
+
+.home-page .home-admin {
+    margin-top: 30px;
+}
+
+.home-page .home-add-btn {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Empty Message */
+
+.home-page .home-empty {
+    color: #777;
+}
+
+@media (max-width: 600px) {
+    .home-page {
+        width: 95%;
+    }
+
+    .home-page .home-movie-list {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,126 @@
+
+/* BOOKING PAGE ONLY */
+
+.booking-page {
+    width: 100%;
+    padding: 35px 15px;
+}
+
+/* Booking Card */
+
+.booking-page .booking-card {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+}
+
+/* Heading */
+
+.booking-page .booking-card h2 {
+    text-align: center;
+    color: #e63946;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.booking-page .booking-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Movie Details */
+
+.booking-page .booking-details {
+    background: #f8f8f8;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.booking-page .booking-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 5px;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+}
+
+.booking-page .booking-info:last-child {
+    border-bottom: none;
+}
+
+.booking-page .booking-info span {
+    color: #666;
+}
+
+.booking-page .booking-info strong {
+    color: #333;
+}
+
+/* Form */
+
+.booking-page .booking-form p {
+    margin-bottom: 18px;
+}
+
+.booking-page .booking-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.booking-page .booking-form input:not([type="submit"]),
+.booking-page .booking-form select,
+.booking-page .booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+.booking-page .booking-form input:focus,
+.booking-page .booking-form select:focus,
+.booking-page .booking-form textarea:focus {
+    outline: none;
+    border-color: #e63946;
+}
+
+/* Submit Button */
+
+.booking-page .booking-form input[type="submit"] {
+    width: 100%;
+    padding: 13px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.booking-page .booking-form input[type="submit"]:hover {
+    background: #c82333;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+    .booking-page .booking-card {
+        padding: 20px;
+    }
+
+    .booking-page .booking-card h2 {
+        font-size: 23px;
+    }
+}

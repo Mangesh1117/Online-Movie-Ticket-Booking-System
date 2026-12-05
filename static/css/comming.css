@@ -1,0 +1,47 @@
+
+
+/* COMING SOON PAGE CSS */
+
+.coming-soon-container {
+    width: 90%;
+    min-height: 400px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Heading */
+
+.coming-soon-container h2 {
+    color: #e63946;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 45px 70px;
+    border-radius: 10px;
+    border-top: 5px solid #e63946;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.coming-soon-container h2:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .coming-soon-container {
+        min-height: 300px;
+    }
+
+    .coming-soon-container h2 {
+        font-size: 25px;
+        padding: 30px 35px;
+    }
+
+}

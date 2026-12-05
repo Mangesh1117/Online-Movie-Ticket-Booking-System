@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-card">
+
+            <div class="login-header">
+                <h2>Please Login</h2>
+                <p>Welcome back! Login to your account.</p>
+            </div>
+
+            <div class="login-form">
+                <form method="post">
+                    {% csrf_token %}
+                    {{form.as_p}}
+
+                    <input type="submit" name="login" value="Login" class="login-btn">
+                </form>
+            </div>
+
+            <div class="login-footer">
+                <p>It's good to have you back!</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
